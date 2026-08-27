@@ -7,9 +7,9 @@
 
 | # | Deliverable | File |
 |---|-------------|------|
-| 1 | Requirements table, 5 FRs and 2 NFRs | [`A1_Requirements_Table.docx`](A1_Requirements_Table.docx) / [PDF](A1_Requirements_Table.pdf) |
+| 1 | Requirements table, 5 FRs and 2 NFRs | [`A1_Requirements_Table.pdf`](A1_Requirements_Table.pdf) |
 | 2 | UML use-case diagram | [`A1_UseCase_Diagram.pdf`](A1_UseCase_Diagram.pdf) / [PNG](A1_UseCase_Diagram.png) |
-| 3 | Use-case flow specification, 1 page | [`A1_UseCase_Flow.docx`](A1_UseCase_Flow.docx) / [PDF](A1_UseCase_Flow.pdf) |
+| 3 | Use-case flow specification, 1 page | [`A1_UseCase_Flow.pdf`](A1_UseCase_Flow.pdf) |
 
 ## Scope
 
